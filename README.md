@@ -1,0 +1,2 @@
+# weblatiahan
+untuk latiahan scurtiy
